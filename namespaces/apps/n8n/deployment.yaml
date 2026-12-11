@@ -23,7 +23,7 @@ spec:
                 fsGroup: 1000
             containers:
                 - name: n8n
-                  image: docker.io/n8nio/n8n:3.5.1@sha256:c8d3b4ccb9e27df712057d17be18469c4aed8243309e392191ec49bf1a37697e
+                  image: docker.io/n8nio/n8n:3.6.2@sha256:63ec14e40daaed3c5acca9f21d4d430e38edbd0d792056aeb5fb21cf517cc983
                   env:
                       - name: N8N_PORT
                         value: "5678"
