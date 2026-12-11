@@ -19,7 +19,7 @@ spec:
             enableServiceLinks: false
             containers:
                 - name: siyuan
-                  image: docker.io/b3log/siyuan:latest@sha256:3e1b65ce633e437fed4ed440367d0dc316039b02d4554a47bdda16790b6a973d
+                  image: docker.io/b3log/siyuan:latest@sha256:2fec11cb76d476a25cec446e5267e0bb39de5fef43a87c893d35ed5fa8ab0589
                   args:
                       - serve
                       - --workspace=/data
